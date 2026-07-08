@@ -81,3 +81,91 @@ body {
   color: #fff;
   cursor: pointer;
 }
+
+/* ==========================
+   Tablets (768px and below)
+========================== */
+@media (max-width: 768px) {
+  .container {
+    width: 92%;
+    padding: 25px;
+  }
+
+  .story-title {
+    font-size: 1.6rem;
+  }
+
+  .story-text {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .button-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .choice-btn,
+  .choice-btn-2 {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+  }
+}
+
+/* ==========================
+   Phones (480px and below)
+========================== */
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .container {
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .story-title {
+    font-size: 1.4rem;
+  }
+
+  .story-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .choice-btn,
+  .choice-btn-2 {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+}
+
+/* ==========================
+   Very Small Phones (320px)
+========================== */
+@media (max-width: 320px) {
+  .container {
+    padding: 15px;
+  }
+
+  .story-title {
+    font-size: 1.2rem;
+  }
+
+  .story-text {
+    font-size: 0.9rem;
+  }
+
+  .choice-btn,
+  .choice-btn-2 {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+}
