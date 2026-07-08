@@ -82,6 +82,34 @@ function displayScene() {
   if (currentScene === 2) {
     setTimeout(function () {
       lightningSound.play();
+
+      const tl = gsap.timeline();
+
+      tl.to("body", {
+        backgroundColor: "#ffffff",
+        duration: 0.08
+      })
+      .to("body", {
+        backgroundColor: "#121214",
+        duration: 0.15
+      })
+      .to("body", {
+        backgroundColor: "#ffffff",
+        duration: 0.05
+      })
+      .to("body", {
+        backgroundColor: "#121214",
+        duration: 0.2
+      })
+      .to(".container", {
+        boxShadow: "0 0 80px white",
+        duration: 0.08
+      })
+      .to(".container", {
+        boxShadow: "0 8px 24px rgba(0,0,0,0.5)",
+        duration: 0.2
+      });
+
     }, 1500);
 
     const pause = setTimeout(function () {
